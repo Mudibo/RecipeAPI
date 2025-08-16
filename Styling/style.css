@@ -1,0 +1,518 @@
+/*Entire stylesheet styling */
+*{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin:0;
+}
+/*End of entire stylesheet styling */
+
+
+/*navigation bar styling */
+.logout-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    color: #fff;
+    background-color: #28a745;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.logout-button:hover,
+.logout-button:hover {
+    background-color: #0056b3;
+}
+.navbar_img{
+    width:70px;
+    height:70px;
+    margin-top: 10px;
+    margin-left: -50px;
+    border-radius: 30px;
+}
+.navbar{
+    margin-left: -30px;
+    margin-top: -30px;
+    width:100%;
+}
+.navbar_ul{
+    display:flex;
+    flex-direction: row;
+    text-decoration: none;
+    align-items: center;
+    margin-left: 100px;
+}
+.navbar_list{
+    list-style-type: none;
+    text-decoration: none;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    margin-right: 30px;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.navbar_list a{
+    list-style-type: none;
+    text-decoration: none;
+    color:black;
+    font-size: 18px;
+}
+.navbar_list:hover{
+    transform:translateY(-3px);
+    transition: .3s;
+}
+.navbar_list a:hover{
+    color:#ff8c00;
+    transition: .3s ease;
+}
+.btn_navbar_signup{
+    margin-top: 40px;
+    margin-left: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    background-color:#ff8c00;
+    color:black;
+    cursor: pointer;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    width:100%;
+}
+.btn_navbar_signup:hover {
+    color:white;
+    background-color: red;
+    transition:.5s;
+}
+.btn_addRecipe{
+    margin-top: 40px;
+    margin-left: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    background-color:#ff8c00;
+    color:black;
+    cursor: pointer;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    width:100%;
+}
+.btn_addRecipe:hover {
+    color:white;
+    background-color: red;
+    transition:.5s;
+}
+
+/*End of navigation bar styling */
+
+/*Hero section styling */
+.hero_title h2{
+    color:red;
+    margin-top: 60px;
+    text-align: center;
+    font-size: 40px;
+    width:100%;
+    display: flex;
+    
+}
+.hero_section_text{
+    position: absolute;
+    top:10px;
+    left:350px;
+    color:#ff8c00;
+    font-size: 20px;
+    width: 100%;
+}
+.Hero_Image{
+    
+    height:400px;
+    width:100%;
+    margin-top: 20px;
+    border-radius: 10px;
+    margin-left: 0;
+    display:flex;
+    filter:brightness(50%); /*Darken the image by reducing brightness */
+}
+.hero_title{
+    position:relative;
+}
+.btn_getStarted{
+    position:absolute;
+    bottom:10px;
+    left:0;
+    background-color:#ff8c00;
+    font-size: 20px;
+    cursor:pointer;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    margin-left: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width:30%;
+}
+.btn_getStarted:hover{
+    background-color: red;
+    transition: .5s ease;
+    color:white;
+}
+.btn_exporeRecipes{
+    position:absolute;
+    bottom:80px;
+    left:0;
+    background-color: #ff8c00;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    margin-left: 0;
+    width: 30%;
+}
+.btn_exporeRecipes:hover{
+    background-color: red;
+    transition: .5s ease;
+    color:white;
+}
+
+.hero_section{
+    max-height: 70vh;
+}
+
+.hero_img1{
+    border-radius:300px;
+    height:350px;
+    width:350px;
+    margin-top: -40px;
+    margin-left: 40px;
+}
+#btn_go_recipes{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    border:2px solid red;
+    border-radius: 5px;
+    color:white;
+    cursor:pointer;
+    background-color:black;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+#btn_go_recipes:hover{
+    background-color: red;
+    color:white;
+    transition: .5s;
+}
+/*End of hero section styling */
+/* Home page styling */
+.Lobster_Read_More{
+    background-color: #ff8c00;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: center;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    border-radius: 20px;
+    margin-left: 0;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.Lobster_Read_More:hover{
+    background-color: red;
+    transition: .5s ease;
+    color:white;
+}
+.popular_recipes{
+    margin-top:60px;
+}
+.popular_recipes_title h2{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.popular_img{
+    width:200px;
+    height:200px;
+    
+}
+.popular_recipe_content{
+    display:flex;
+    flex-wrap: wrap;
+    
+}
+.popular_recipe{
+    margin-left: 25px;
+    font-size: 15px;
+}
+.popular_recipe h3 {
+    margin-left: 10px;
+}
+.popular_recipe_content{
+    justify-content: center;
+    display: flex;
+    max-width:100%;
+}
+/*End of home page styling */
+
+/*Footer styling */
+.footer_links{
+    display:block;
+    justify-content: center;
+    
+}
+.footer_socials{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    border-bottom: 2px solid white;
+}
+.footer_text{
+    text-align: center;
+    border-bottom: 2px solid white;
+}
+.footer_container {
+    margin-top: 20px;   
+    background-color: black;
+    color:#ff8c00;
+    height:50vh;
+    width:100%;
+}
+.footer_img{
+    width:30px;
+    height:30px;
+    display: flex;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+.footer_title{
+    margin-left: 30px;
+    padding:10px;
+    font-size: 20px;
+}
+.footer_policies{
+    display:flex;
+    justify-content: center;
+    border-bottom: 2px solid white;
+    
+}
+.footer_policy_text{
+    margin-left: 20px;
+    color:#ff8c00;
+    list-style-type: none;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 20px;
+    padding:5px;
+    border-right: 2px solid white;
+    margin-bottom: 20px;
+}
+
+
+/*End of footer styling */
+/*Registration form styling */
+.reg_form{
+    display:flex;
+    flex-direction: column;
+    width:50%;
+    margin:auto;
+    border:2px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+}
+
+.Register_img{
+    width:500px;
+}
+.Form_content{
+    display:flex;
+}
+.reg_input_fields{
+    
+    border: 2px solid black;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    font-size: 15px;
+    color:black;
+    background-color: white;
+}
+.reg_title{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color:#ff8c00;
+}
+.role_options{
+    text-align:left;
+}
+.role_selection {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width:100%;
+}
+.reg_label_field{
+    font-size: 20px;
+    color:#ff8c00;
+}
+#register{
+    border:2px solid black;
+    border-radius: 5px;
+    font-size: 30px;
+}
+select{
+    width:100%;
+    padding: 10px 10px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+}
+select:focus{
+    border-color: black;
+}
+#btn_register{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    border:2px solid black;
+    border-radius: 5px;
+    color:black;
+    cursor:pointer;
+    text-align: center;
+    background-color:#ff8c00;
+    width: 100%;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+#btn_register:hover{
+    background-color: red;
+    color:white;
+    transition: .5s;
+}
+/*end of registration form styling */
+
+/*Recipes styling*/
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.recipes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.recipe-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.recipe-card h2 {
+    font-size: 1.5em;
+    margin-top: 0;
+}
+/*Cards styling for recipes_dashboard*/
+/* Card container */
+.recipe-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* Individual recipe card */
+.recipe-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+}
+
+/* Recipe title */
+.recipe-card h2 {
+    font-size: 1.5em;
+    margin: 0 0 10px;
+}
+
+/* Recipe description */
+.recipe-card p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 8px 0;
+}
+
+/* Recipe image */
+.recipe-image {
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* Edit button */
+.edit-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 15px;
+    color: #fff;
+    background-color: #007bff;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Add recipe button */
+.add-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    color: #fff;
+    background-color: #28a745;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.add-button:hover,
+.edit-button:hover {
+    background-color: #0056b3;
+}
+
+
+

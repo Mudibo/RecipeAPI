@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <ul class="navbar_ul">
+            <a href="/"><li class="navbar_list"><img src="../Images/logo.avif" class="navbar_img"></li></a>
+            <li class="navbar_list"><a href="/">HOME</a></li>
+            <li class="navbar_list"><a href="/about-us">ABOUT US</a></li>
+            <li class="navbar_list"><a href="/view-recipes">RECIPES</a></li>
+            <li class="navbar_list"><a href="/kitchen-tips">KITCHEN TIPS</a></li>
+            <a href="/add-recipe" class="add-button">Add New Recipe</a> <!-- Button to add a new recipe -->
+            <a href="/logout" class="logout-button" id="logout-button">Logout</a>
+        </ul>
+    </div>
+    <h1>Personal Dashboard</h1>
+
+    <div class="recipe-cards-container">
+        <% if (recipes && recipes.length > 0) { %>
+            <% recipes.forEach(recipe => { %>
+                <div class="recipe-card">
+                    <h2><%= recipe.recipe_name %></h2>
+                    <p><%= recipe.description %></p>
+                    <p><strong>Prep Time:</strong> <%= recipe.preparation_time %> mins</p>
+                    <p><strong>Cook Time:</strong> <%= recipe.cook_time %> mins</p>
+                    <% if (recipe.image_url) { %>
+                        <img src="<%= recipe.image_url %>" alt="<%= recipe.recipe_name %> image" class="recipe-image">
+                    <% } %>
+                    <!-- Link to edit the recipe -->
+                    <a href="/recipes/edit/<%= recipe.recipe_id %>" class="edit-button">Edit Recipe</a>
+                    <!--Link to delete the recipe-->
+                    <form class="delete-form" action="/recipes/delete/<%=recipe.recipe_id%>" method="POST" data-recipe-id="<%=recipe.recipe_id%>" style="display:inline;">
+                        <button type="submit" class="btn-deleteRecipe">DELETE RECIPE</button>
+                    </form>
+                </div>
+            <% }) %>
+        <% } else { %>
+            <p>You haven't added any recipes yet.</p>
+        <% } %>
+    </div>
+    <div class="footer_container">
+        <div class="footer_links">
+            <div class="footer_text">
+                <h1 class="footer_title">Reach Out Via Our Social Platforms!</h1>
+            </div>
+            <div class="footer_socials">
+                <a href="https://x.com/"><img src="../Images/twitter.png" class="footer_img"></a>
+                <a href="https://www.linkedin.com/in/sean-mudibo-349112193/"><img src="../Images/linkedin.png" class="footer_img"></a>
+                <a href="https://www.facebook.com/"><img src="../Images/facebook.png" class="footer_img"></a>
+                <a href="https://www.whatsapp.com/"><img src="../Images/whatsapp.png" class="footer_img"></a>
+            </div>
+            <div class="footer_policies">
+                <a href="" class="footer_policy_text"><p>Data Privacy Policy</p></a>
+                <a href="" class="footer_policy_text"><p>Legal Notice</p></a>
+                <a href="" class="footer_policy_text"><p>Cookie Policy</p></a>
+                <a href="../Pages/FAQ.html" class="footer_policy_text"><p>FAQs</p></a>
+            </div>
+        </div>
+    </div>
+    <script src="../dashboard.js"></script>
+</body>
+</html>

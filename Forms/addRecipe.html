@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calinary Canvas | Add Recipe</title>
+    <script src="../JavascriptFile/recipeApp.js"></script>
+    <style>
+        /* Reset some basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Add a New Recipe</h1>
+    <form action="/add-recipe" method="post">
+        <label for="recipe_name">Recipe Name</label>
+        <input type="text" id="recipe_name" name="recipe_name" required><br>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" required></textarea><br>
+
+        <label for="prep_time">Preparation Time (minutes)</label>
+        <input type="number" id="prep_time" name="prep_time" required><br>
+
+        <label for="cook_time">Cook Time (minutes):</label>
+        <input type="number" id="cook_time" name="cook_time"><br>
+
+        <label for="image_url">Image URL</label>
+        <input type="text" id="image_url" name="image_url"><br>
+
+        <label for="ingredients">Ingredients</label>
+        <textarea id="ingredients" name="ingredients"></textarea><br>
+
+        <label for="instructions">Instructions</label>
+        <textarea id="instructions" name="instructions" required></textarea><br>
+
+        <label for="category_id">Category</label>
+        <select id="category_id" name="category_id">
+            <option value="1">Appetizers</option>
+            <option value="2">Main Courses</option>
+            <option value="3">Desserts</option>
+        </select>
+
+        <input type="submit" value="Add Recipe">
+    </form>
+</body>
+</html>

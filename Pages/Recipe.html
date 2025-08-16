@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calinary Canvas | Recipes</title>
+    <link rel="stylesheet" href="../Styling/style.css">
+    <style>
+        /* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#recipes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.recipe-item {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.recipe-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul class="navbar_ul">
+            <a href="../Pages/index.html"><li class="navbar_list"><img src="../Images/logo.avif" class="navbar_img"></li></a>
+            <li class="navbar_list"><a href="index.html">HOME</a></li>
+            <li class="navbar_list"><a href="aboutus.html">ABOUT US</a></li>
+            <li class="navbar_list"><a href="Recipe.html">RECIPES</a></li>
+            <li class="navbar_list"><a href="kitchentips.html">KITCHEN TIPS</a></li>
+            <a href="../Forms/register.html"><button class="btn_navbar_signup">Sign Up</button></a>
+        </ul>
+    </div>
+    <h1>Recipes</h1>
+    <div id="recipes"></div>
+
+    <script>
+// Function to fetch recipes and display them
+function fetchRecipes() {
+    fetch('/view-recipes') // Fetch data from the /view-recipes endpoint
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            return response.json(); // Parse JSON data
+        })
+        .then(data => {
+            const recipesDiv = document.getElementById('recipes');
+            recipesDiv.innerHTML = ''; // Clear previous content
+            data.forEach(recipe => {
+                const recipeItem = document.createElement('div');
+                recipeItem.className = 'recipe-item'; 
+                recipeItem.innerHTML = `
+                    <h2>${recipe.recipe_name}</h2>
+                    <p>${recipe.description}</p>
+                    <p>Preparation Time: ${recipe.preparation_time} minutes</p>
+                    <p>Cooking Time: ${recipe.cook_time} minutes</p>
+                    <img src="${recipe.image_url}" alt="${recipe.recipe_name}" style="width: 200px;">
+                    <hr>
+                `;
+                recipesDiv.appendChild(recipeItem); // Append the new recipe item to the container
+            });
+        })
+        .catch(error => console.error('Error fetching recipes:', error));
+}
+
+// Call the function to fetch recipes when the page loads
+document.addEventListener('DOMContentLoaded', fetchRecipes);
+    </script>
+    
+</body>
+</html>

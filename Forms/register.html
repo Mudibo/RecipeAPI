@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calinary Canvas | Registration</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="../JavascriptFiles/register.js"></script>
+</head>
+<body>
+    <div class="navbar">
+        <ul class="navbar_ul">
+            <a href="/"><li class="navbar_list"><img src="../Images/logo.avif" class="navbar_img"></li></a>
+            <li class="navbar_list"><a href="/">HOME</a></li>
+            <li class="navbar_list"><a href="/about-us">ABOUT US</a></li>
+            <li class="navbar_list"><a href="/view-recipes">RECIPES</a></li>
+            <li class="navbar_list"><a href="/kitchen-tips">KITCHEN TIPS</a></li>
+            <a href="/login"><button class="btn_navbar_signup">Login</button></a>
+        </ul>
+    </div>
+        <div class="Reg_body">
+            <form id="reg_form" action="/register-api-user" method="POST">
+                <div class="reg_form">
+                    <h2 id="reg_title" class="reg_title">Sign Up</h2>
+                    <label for="username" class="reg_label_field">Username</label>
+                    <input type="text" id="username" name="username" class="reg_input_fields" required>
+                    <label for="password" class="reg_label_field" >Password</label>
+                    <input type="password" id="password" name="password"  class="reg_input_fields" required>
+                    <label for="email" class="reg_label_field">Email</label>
+                    <input type="email" id="email" name="email"  class="reg_input_fields" required>
+                    <label id="role" name="role" class="reg_label_field">Role</label>
+                    <select id="role" name="role" class="role_selection">
+                        <option class="role_options">Administrator</option>
+                        <option>User</option>
+                    </select><br>
+                    <button type="submit" id="btn_register" value="REGISTER">Register</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="footer_container">
+            <div class="footer_links">
+                <div class="footer_text">
+                    <h1 class="footer_title">Reach Out Via Our Social Platforms!</h1>
+                </div>
+                <div class="footer_socials">
+                    <a href="https://x.com/"><img src="../Images/twitter.png" class="footer_img"></a>
+                    <a href="https://www.linkedin.com/in/sean-mudibo-349112193/"><img src="../Images/linkedin.png" class="footer_img"></a>
+                    <a href="https://www.facebook.com/"><img src="../Images/facebook.png" class="footer_img"></a>
+                    <a href="https://www.whatsapp.com/"><img src="../Images/whatsapp.png" class="footer_img"></a>
+                </div>
+                <div class="footer_policies">
+                    <a href="" class="footer_policy_text"><p>Data Privacy Policy</p></a>
+                    <a href="" class="footer_policy_text"><p>Legal Notice</p></a>
+                    <a href="" class="footer_policy_text"><p>Cookie Policy</p></a>
+                    <a href="../Pages/FAQ.html" class="footer_policy_text"><p>FAQs</p></a>
+                </div>
+            </div>
+        </div>
+</body>
+</html>

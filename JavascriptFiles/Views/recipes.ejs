@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>All Recipes</h1>
+    <div class="recipes-container">
+        <% recipes.forEach(recipe => { %>
+            <div class="recipe-card">
+                <h2><%= recipe.recipe_name %></h2>
+                <p><strong>Description:</strong> <%= recipe.description %></p>
+                <p><strong>Preparation Time:</strong> <%= recipe.preparation_time %> minutes</p>
+                <p><strong>Cook Time:</strong> <%= recipe.cook_time %> minutes</p>
+                <p><strong>Instructions:</strong> <%= recipe.instructions %></p>
+                <% if (recipe.image_url) { %>
+                    <img src="<%= recipe.image_url %>" alt="<%= recipe.recipe_name %>" class="recipe-image">
+                <% } %>
+                <p><strong>Ingredients:</strong> <%= recipe.ingredients %></p>
+            </div>
+        <% }); %>
+    </div>
+</body>
+</html>
